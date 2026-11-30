@@ -37,31 +37,6 @@ stickyClose.addEventListener('click', () => {
 window.addEventListener('scroll', onScroll, { passive: true });
 onScroll();
 
-// ===== Pay calculator =====
-const SHIFT_PAY = 500;         // оплата за смену — минимальная, поэтому суммы «от»
-const AVG_TIPS_PER_SHIFT = 100; // средние чаевые за смену
-const shifts = document.getElementById('shifts');
-const usd = (n) => '$' + Math.round(n).toLocaleString('en-US');
-
-function paintRange(el) {
-  const p = ((el.value - el.min) / (el.max - el.min)) * 100;
-  el.style.setProperty('--p', p + '%');
-}
-
-function calc() {
-  const s = +shifts.value;
-  const weekly = s * SHIFT_PAY;   // зарплата зависит только от числа смен
-  const tips = s * AVG_TIPS_PER_SHIFT;
-  document.getElementById('shiftsOut').textContent = s;
-  document.getElementById('calcTotal').textContent = 'от ' + usd(weekly);
-  document.getElementById('calcBreak').textContent =
-    `от ${usd(weekly * 52)} в год без чаевых · плюс чаевые, в среднем ~${usd(tips)} в неделю`;
-  paintRange(shifts);
-}
-
-shifts.addEventListener('input', calc);
-calc();
-
 // ===== Мессенджеры: готовое сообщение для Telegram и WhatsApp =====
 const WA_NUMBER = '17865690892';
 const TG_USERNAME = 'litosh_art';
@@ -74,7 +49,7 @@ document.querySelectorAll('[data-msg="tg"]').forEach((a) => { a.href = `https://
 
 // ===== Reveal on scroll =====
 const revealTargets = document.querySelectorAll(
-  '.section__head, .benefit, .calc__card, .gallery, .review, .step, .promise__list li, .faq__list, .apply__actions'
+  '.section__head, .benefit, .gallery, .review, .step, .promise__list li, .faq__list, .apply__actions'
 );
 revealTargets.forEach((el) => el.classList.add('reveal'));
 

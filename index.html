@@ -66,11 +66,10 @@
   <div class="container header__inner">
     <a href="#top" class="logo" aria-label="Velura Spa — на главную">
       <svg class="logo__mark" aria-hidden="true"><use href="#logo-mark"/></svg>
-      <span class="logo__text">Velura<small>spa · wellness</small></span>
+      <span class="logo__text">Velura<small>spa · relax</small></span>
     </a>
     <nav class="nav" aria-label="Разделы">
       <a href="#conditions">Почему мы</a>
-      <a href="#income">Доход</a>
       <a href="#reviews">Истории</a>
       <a href="#faq">Вопросы</a>
     </nav>
@@ -102,7 +101,6 @@
           <a href="https://t.me/litosh_art?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D0%BE%20%D0%BF%D0%BE%D0%B2%D0%BE%D0%B4%D1%83%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D0%BC%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%81%D1%82%D0%BE%D0%BC." target="_blank" rel="noopener" class="btn btn--tg btn--lg" data-msg="tg" data-place="hero"><svg class="ic"><use href="#i-tg"/></svg>Написать в Telegram</a>
           <a href="https://wa.me/17865690892?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D0%BE%20%D0%BF%D0%BE%D0%B2%D0%BE%D0%B4%D1%83%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D0%BC%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%81%D1%82%D0%BE%D0%BC." target="_blank" rel="noopener" class="btn btn--wa btn--lg" data-msg="wa" data-place="hero"><svg class="ic"><use href="#i-wa"/></svg>WhatsApp</a>
         </div>
-        <p class="hero__hint">Без резюме и анкет — просто напишите «Привет». Или сначала <a href="#income">посчитайте свой доход&nbsp;→</a></p>
 
         <div class="hero__proof">
           <div class="avatars" aria-hidden="true">
@@ -134,8 +132,8 @@
           <div><small>От компании</small><b>Бесплатное жильё</b></div>
         </div>
         <div class="float-card float-card--reply">
-          <span class="pulse"></span>
-          <div><small>Отвечаем на сообщения</small><b>в среднем за 15 минут</b></div>
+          <span class="float-card__icon float-card__icon--sage"><svg class="ic"><use href="#i-book"/></svg></span>
+          <div><b>Берём без опыта</b></div>
         </div>
       </div>
     </div>
@@ -173,51 +171,14 @@
         <article class="benefit">
           <span class="benefit__icon"><svg class="ic"><use href="#i-cal"/></svg></span>
           <h3>Гибкий график</h3>
-          <p>Вы сами определяете количество смен — от 2 до 5 в неделю. Легко совмещать с учёбой или другой работой.</p>
+          <p>Вы сами определяете, сколько смен брать. Легко совмещать с учёбой или другой работой.</p>
         </article>
-        <article class="benefit">
-          <span class="benefit__icon"><svg class="ic"><use href="#i-shield"/></svg></span>
-          <h3>Безопасность</h3>
-          <p>Проверенные записи, строгие правила драпировки и поведения, тревожная кнопка в каждом кабинете. Нарушителей блокируем навсегда.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- 6. Калькулятор дохода: вовлечение + персонализация -->
-  <section class="section" id="income">
-    <div class="container calc">
-      <div class="calc__intro">
-        <p class="eyebrow">Калькулятор дохода</p>
-        <h2 class="h2">Сколько вы будете <em>зарабатывать</em></h2>
-        <p class="section__sub">Двигайте ползунок — расчёт по нашей реальной системе оплаты. Без звёздочек и мелкого шрифта.</p>
-
-        <div class="calc__formula">
-          <div><b>от $500</b><span>за смену</span></div>
-          <div class="plus">+</div>
-          <div><b>100%</b><span>ваших чаевых</span></div>
-        </div>
-      </div>
-
-      <div class="calc__card">
-        <div class="field">
-          <label class="field__label" for="shifts">Смен в неделю <output id="shiftsOut">4</output></label>
-          <input type="range" id="shifts" min="2" max="5" value="4" />
-          <div class="range-hint"><span>2 — частичная занятость</span><span>5 — полная</span></div>
-        </div>
-
-        <div class="calc__result">
-          <span>Ваш доход в неделю</span>
-          <b id="calcTotal">от $2,000</b>
-          <small id="calcBreak">от $104,000 в год без чаевых · плюс чаевые, в среднем ~$400 в неделю</small>
-        </div>
-        <a href="#apply" class="btn btn--primary btn--block">Как начать зарабатывать? <svg class="ic"><use href="#i-arrow"/></svg></a>
       </div>
     </div>
   </section>
 
   <!-- 8. Переезд -->
-  <section class="section section--tint">
+  <section class="section">
     <div class="container housing">
       <div class="housing__copy">
         <p class="eyebrow">Переезжаете из другого города?</p>
@@ -226,9 +187,7 @@
         <ul class="list-check list-check--lg">
           <li><svg class="ic"><use href="#i-check"/></svg>Бесплатное жильё</li>
           <li><svg class="ic"><use href="#i-check"/></svg>Оборудовано всей нужной современной мебелью</li>
-          <li><svg class="ic"><use href="#i-check"/></svg>Недалеко от студии</li>
         </ul>
-        <a href="#apply" class="btn btn--ghost housing__btn">Спросить про переезд <svg class="ic"><use href="#i-arrow"/></svg></a>
       </div>
       <div class="gallery" aria-label="Фотографии жилья">
         <div class="ph ph--a"><img src="images/kitchen.png" alt="Кухня в квартире для мастеров" width="400" height="345" loading="lazy" /><span>Кухня</span></div>
@@ -239,11 +198,11 @@
   </section>
 
   <!-- 9. Истории, а не «всё супер» -->
-  <section class="section" id="reviews">
+  <section class="section section--tint" id="reviews">
     <div class="container">
       <div class="section__head">
         <p class="eyebrow">Истории мастеров</p>
-        <h2 class="h2">Они тоже <em>сомневались</em></h2>
+        <h2 class="h2">Отзывы <em>о работе</em></h2>
       </div>
 
       <div class="reviews">
@@ -280,7 +239,7 @@
   </section>
 
   <!-- 10. Процесс найма: снимаем неизвестность -->
-  <section class="section section--tint">
+  <section class="section">
     <div class="container">
       <div class="section__head">
         <p class="eyebrow">Как к нам попасть</p>
@@ -291,7 +250,7 @@
         <li class="step">
           <span class="step__num">1</span>
           <h3>Сообщение</h3>
-          <p>Напишите «Привет». Без резюме и анкет.</p>
+          <p>Напишите нам в Telegram или WhatsApp.</p>
           <span class="step__time"><svg class="ic"><use href="#i-clock"/></svg>10 секунд</span>
         </li>
         <li class="step">
@@ -302,13 +261,13 @@
         </li>
         <li class="step">
           <span class="step__num">3</span>
-          <h3>Визит в студию</h3>
-          <p>Покажем студию, познакомим с командой и проведём пробную смену по желанию.</p>
+          <h3>Общение с менеджером</h3>
+          <p>Менеджер подробно расскажет об условиях и жилье, поможет подобрать график и дату первой смены.</p>
         </li>
         <li class="step">
           <span class="step__num">4</span>
           <h3>Оффер и старт</h3>
-          <p>Быстрое оформление и планируем график смен.</p>
+          <p>Быстрое оформление — и вы выходите на первую смену.</p>
           <span class="step__time"><svg class="ic"><use href="#i-clock"/></svg>в течение недели</span>
         </li>
       </ol>
@@ -320,7 +279,7 @@
     <div class="container promise__inner">
       <div>
         <p class="eyebrow eyebrow--light">Наши обещания — письменно</p>
-        <h2 class="h2 h2--light">Если не подойдёт — <em>вы ничего не теряете</em></h2>
+        <h2 class="h2 h2--light">Наши <em>гарантии</em></h2>
       </div>
       <ul class="promise__list">
         <li><svg class="ic"><use href="#i-shield"/></svg><span><b>Пробная смена оплачивается.</b> Даже если после неё решите не оставаться — деньги за смену ваши.</span></li>
@@ -334,8 +293,8 @@
     <div class="container faq">
       <div class="faq__head">
         <p class="eyebrow">Частые вопросы</p>
-        <h2 class="h2">Спросите то, о&nbsp;чём <em>неудобно</em> спрашивать</h2>
-        <p class="section__sub">Не нашли ответ? Напишите нам — ответит живой человек, а не бот.</p>
+        <h2 class="h2">Ответы на <em>вопросы</em></h2>
+        <p class="section__sub">Не нашли ответ? Напишите нам.</p>
         <div class="faq__btns">
           <a href="https://t.me/litosh_art?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D0%BE%20%D0%BF%D0%BE%D0%B2%D0%BE%D0%B4%D1%83%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D0%BC%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%81%D1%82%D0%BE%D0%BC." target="_blank" rel="noopener" class="btn btn--tg" data-msg="tg" data-place="faq"><svg class="ic"><use href="#i-tg"/></svg>Telegram</a>
           <a href="https://wa.me/17865690892?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D0%BE%20%D0%BF%D0%BE%D0%B2%D0%BE%D0%B4%D1%83%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D0%BC%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%81%D1%82%D0%BE%D0%BC." target="_blank" rel="noopener" class="btn btn--wa" data-msg="wa" data-place="faq"><svg class="ic"><use href="#i-wa"/></svg>WhatsApp</a>
@@ -344,11 +303,11 @@
       <div class="faq__list">
         <details open>
           <summary>Нужен ли опыт?</summary>
-          <p>Нет. Мы научим технике с нуля, а на первых сменах рядом с вами будет наставник. Перед стартом можно пройти пробную смену и посмотреть, подходит ли вам работа.</p>
+          <p>Нет. Мы научим технике с нуля, а на первых сменах рядом с вами будет наставник. Перед стартом можно пройти пробную смену.</p>
         </details>
         <details>
           <summary>Сколько я буду зарабатывать?</summary>
-          <p>От $500 за смену плюс все чаевые — они полностью остаются вам. Оплата приходит после каждой смены. Примерный доход за неделю и год можно посчитать в калькуляторе выше.</p>
+          <p>От $500 за смену плюс все чаевые — они полностью остаются вам. Оплата приходит после каждой смены.</p>
         </details>
         <details>
           <summary>Как устроено жильё?</summary>
@@ -356,7 +315,7 @@
         </details>
         <details>
           <summary>Можно совмещать с учёбой или другой работой?</summary>
-          <p>Да. Вы сами выбираете, сколько смен брать, — от 2 до 5 в неделю.</p>
+          <p>Да. Вы сами выбираете, сколько смен брать, и подстраиваете график под себя.</p>
         </details>      </div>
     </div>
   </section>
@@ -366,11 +325,10 @@
     <div class="container apply__grid">
       <div class="apply__copy">
         <p class="eyebrow eyebrow--light">Ваш первый шаг</p>
-        <h2 class="h2 h2--light">Без анкет и звонков — просто <em>напишите нам</em></h2>
-        <p class="apply__sub">Напишите в удобный мессенджер — ответит живой человек, а не бот.</p>
+        <h2 class="h2 h2--light">Остались вопросы? Просто <em>напишите нам</em></h2>
+        <p class="apply__sub">Напишите в удобный мессенджер.</p>
 
         <ul class="apply__perks">
-          <li><svg class="ic"><use href="#i-check"/></svg>Не нужно резюме и анкета</li>
           <li><svg class="ic"><use href="#i-check"/></svg>Переписка ни к чему не обязывает</li>
           <li><svg class="ic"><use href="#i-check"/></svg>Отвечаем в течение 15 минут</li>
         </ul>
@@ -394,13 +352,10 @@
   <div class="container footer__inner">
     <a href="#top" class="logo logo--light">
       <svg class="logo__mark" aria-hidden="true"><use href="#logo-mark"/></svg>
-      <span class="logo__text">Velura<small>spa · wellness</small></span>
+      <span class="logo__text">Velura<small>spa · relax</small></span>
     </a>
     <p>Учебный проект. Компания, люди и цифры вымышлены.</p>
     <p>© 2026 Velura Spa</p>
-  </div>
-  <div class="container footer__eeo">
-    <p>Velura Spa — работодатель с равными возможностями (Equal Opportunity Employer). Все кандидаты рассматриваются независимо от расы, цвета кожи, религии, пола, сексуальной ориентации, гендерной идентичности, национального происхождения, возраста, инвалидности или статуса ветерана.</p>
   </div>
 </footer>
 
