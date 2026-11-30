@@ -61,6 +61,24 @@ const PIXELS = {
 
 Отслеживаются события `PageView` (открытие страницы) и `Contact` (клик по Telegram или WhatsApp) с параметрами `channel`, `placement` и `topic`. Проверить можно в консоли браузера (F12 → Console) — каждое событие пишется строкой `[tracking]`.
 
+## Публикация на Vercel
+
+Проект — статический сайт без сборки, Vercel публикует его как есть. Настройки лежат в `vercel.json`: короткие адреса без `.html`, базовые заголовки безопасности и кэш для CSS/JS/SVG на 1 час.
+
+1. Зайдите на [vercel.com](https://vercel.com) и войдите через GitHub.
+2. **Add New → Project** → выберите репозиторий `velura-spa` → **Import**.
+3. Настройки оставьте как есть:
+   - Framework Preset: **Other**
+   - Root Directory: `./`
+   - Build Command и Output Directory — пусто
+4. Нажмите **Deploy**. Через минуту сайт будет доступен по адресу вида `https://velura-spa.vercel.app`.
+
+Дальше каждый `git push` в ветку `main` автоматически обновляет сайт, а для других веток Vercel делает отдельные превью-ссылки.
+
+**Свой домен:** в проекте на Vercel → **Settings → Domains** → добавьте домен и пропишите у регистратора DNS-записи, которые покажет Vercel.
+
+**Пиксели:** после публикации добавьте адрес сайта на Vercel (или свой домен) в настройки пикселей в Meta и TikTok, а в Google Ads — в действие-конверсию.
+
 ## Публикация на GitHub Pages
 
 1. Settings → Pages

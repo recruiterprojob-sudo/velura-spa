@@ -11,6 +11,9 @@ desktop.ini
 # Старая версия лендинга (хранится только локально)
 ru-version/
 
+# Vercel CLI (локальная привязка к проекту)
+.vercel/
+
 # Прочее
 *.log
 node_modules/
