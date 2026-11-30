@@ -38,8 +38,8 @@ window.addEventListener('scroll', onScroll, { passive: true });
 onScroll();
 
 // ===== Мессенджеры: готовое сообщение для Telegram и WhatsApp =====
-const WA_NUMBER = '17865690892';
-const TG_USERNAME = 'litosh_art';
+const WA_NUMBER = '15550100000';        // демо-номер (555-01xx — диапазон для вымышленных номеров)
+const TG_USERNAME = 'velura_spa_demo_contact'; // демо-имя, никому не принадлежит
 // Этот текст сразу появляется в поле ввода, человеку остаётся нажать «Отправить»
 const MESSAGE = 'Здравствуйте! Хочу узнать по поводу работы массажистом.';
 
@@ -49,7 +49,7 @@ document.querySelectorAll('[data-msg="tg"]').forEach((a) => { a.href = `https://
 
 // ===== Reveal on scroll =====
 const revealTargets = document.querySelectorAll(
-  '.section__head, .benefit, .gallery, .review, .step, .promise__list li, .faq__list, .apply__actions'
+  '.section__head, .benefit, .gallery, .review, .step, .faq__list, .apply__actions'
 );
 revealTargets.forEach((el) => el.classList.add('reveal'));
 

@@ -130,7 +130,6 @@ button { font: inherit; cursor: pointer; }
   letter-spacing: .32em; text-transform: uppercase; color: var(--accent);
   margin-top: 7px; padding-left: 2px; white-space: nowrap;
 }
-.footer__eeo { margin-top: 22px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, .08); font-size: 12.5px; line-height: 1.55; color: #7D6F64; }
 .logo--light { --logo-bg: #E8A584; --logo-fg: #221A15; }
 .logo--light .logo__text small { color: #9A8B7F; }
 
@@ -157,13 +156,13 @@ button { font: inherit; cursor: pointer; }
 .header__cta .btn { margin-left: 6px; }
 
 /* ============ Hero ============ */
-.hero { padding: 56px 0 88px; overflow: hidden; }
+.hero { padding: 40px 0 64px; overflow: hidden; }
 .hero__grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; }
 .hero__ticks { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 28px; font-weight: 600; font-size: 15px; }
 .hero__ticks li { display: flex; align-items: center; gap: 8px; }
 .hero__ticks .ic { color: var(--sage); background: var(--sage-soft); border-radius: 50%; padding: 3px; width: 22px; height: 22px; }
-.hero__actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
-.hero__proof { display: flex; align-items: center; gap: 16px; margin-top: 40px; font-size: 14px; color: var(--ink-2); line-height: 1.5; }
+.hero__actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px; }
+.hero__proof { display: flex; align-items: center; gap: 16px; margin-top: 32px; font-size: 14px; color: var(--ink-2); line-height: 1.5; }
 .hero__proof b { color: var(--ink); }
 .avatars { display: flex; }
 .avatars span, .ava {
@@ -178,7 +177,7 @@ button { font: inherit; cursor: pointer; }
 .stars { display: inline-flex; align-items: center; gap: 3px; font-weight: 700; color: var(--ink); }
 .stars .ic { color: #E0A33A; width: 15px; height: 15px; }
 
-.hero__visual { position: relative; height: 600px; }
+.hero__visual { position: relative; height: 540px; }
 /* Логотип компании вместо иллюстрации: арка того же размера, что была у фото */
 .hero__logo {
   position: absolute; inset: 0 40px 0 60px;
@@ -214,15 +213,15 @@ button { font: inherit; cursor: pointer; }
 /* ============ Stats ============ */
 .stats { border-block: 1px solid var(--line); background: var(--card); }
 .stats__grid { display: grid; grid-template-columns: repeat(4, 1fr); }
-.stat { padding: 34px 28px; display: flex; align-items: center; gap: 16px; }
+.stat { padding: 28px 28px; display: flex; align-items: center; gap: 16px; }
 .stat + .stat { border-left: 1px solid var(--line); }
 .stat b { font-family: var(--serif); font-size: 56px; font-weight: 500; line-height: 1; color: var(--accent); white-space: nowrap; }
 .stat span { font-size: 14px; line-height: 1.4; color: var(--ink-2); }
 
 /* ============ Sections ============ */
-.section { padding: 112px 0; }
+.section { padding: 80px 0; }
 .section--tint { background: var(--bg-tint); }
-.section__head { max-width: 720px; margin-bottom: 56px; }
+.section__head { max-width: 720px; margin-bottom: 40px; }
 .section__sub { font-size: 18px; color: var(--ink-2); margin-top: 18px; max-width: 600px; }
 
 
@@ -244,7 +243,7 @@ button { font: inherit; cursor: pointer; }
 
 
 /* Housing */
-.housing { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+.housing { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
 .housing .list-check { margin-top: 28px; }
 .gallery { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 220px 220px; gap: 14px; }
 .ph { border-radius: var(--r); position: relative; overflow: hidden; display: flex; align-items: flex-end; padding: 16px; }
@@ -281,17 +280,9 @@ button { font: inherit; cursor: pointer; }
 .step p { color: var(--ink-2); font-size: 16px; margin-bottom: 14px; }
 .step__time { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; color: var(--sage); background: var(--sage-soft); padding: 5px 12px; border-radius: 999px; }
 
-/* Promise */
-.promise { background: var(--dark); padding: 104px 0; color: #FBF5EE; position: relative; overflow: hidden; }
-.promise::after { content: ""; position: absolute; width: 520px; aspect-ratio: 1; border-radius: 50%; right: -160px; top: -220px; background: radial-gradient(circle, rgba(184, 92, 56, .35), transparent 65%); }
-.promise__inner { display: grid; grid-template-columns: .9fr 1.1fr; gap: 64px; align-items: center; position: relative; z-index: 1; }
-.promise__list { display: grid; gap: 14px; }
-.promise__list li { display: flex; gap: 16px; padding: 22px 24px; border-radius: var(--r); background: var(--dark-2); border: 1px solid rgba(255, 255, 255, .06); color: #CDBFB2; }
-.promise__list b { color: #fff; }
-.promise__list .ic { width: 28px; height: 28px; color: #E8A584; margin-top: 1px; }
 
 /* FAQ */
-.faq { display: grid; grid-template-columns: .8fr 1.2fr; gap: 64px; align-items: start; }
+.faq { display: grid; grid-template-columns: .8fr 1.2fr; gap: 48px; align-items: start; }
 .faq__head { position: sticky; top: 110px; }
 .faq__btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 .faq__list details { border-bottom: 1px solid var(--line); }
@@ -304,18 +295,9 @@ button { font: inherit; cursor: pointer; }
 .faq__list details p { color: var(--ink-2); padding: 0 48px 26px 0; }
 
 /* Apply */
-.apply { background: var(--dark); padding: 112px 0; color: #FBF5EE; position: relative; overflow: hidden; }
+.apply { background: var(--dark); padding: 80px 0; color: #FBF5EE; position: relative; overflow: hidden; }
 .apply::before { content: ""; position: absolute; width: 640px; aspect-ratio: 1; border-radius: 50%; left: -260px; bottom: -320px; background: radial-gradient(circle, rgba(125, 139, 106, .35), transparent 65%); }
-.apply__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; position: relative; z-index: 1; }
-.apply__sub { color: #CDBFB2; font-size: 18px; margin-top: 20px; max-width: 460px; }
-.seats { margin-top: 40px; max-width: 440px; }
-.seats__top { display: flex; justify-content: space-between; font-size: 14px; color: #CDBFB2; margin-bottom: 10px; }
-.seats__top b { color: #fff; }
-.seats__bar { height: 8px; border-radius: 999px; background: rgba(255, 255, 255, .1); overflow: hidden; }
-.seats__bar span { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #E8A584, var(--accent)); }
-.apply__perks { margin-top: 32px; display: grid; gap: 12px; }
-.apply__perks li { display: flex; align-items: center; gap: 12px; color: #EDE3D8; font-weight: 500; }
-.apply__perks .ic { width: 24px; height: 24px; padding: 4px; border-radius: 50%; background: rgba(232, 165, 132, .18); color: #E8A584; }
+.apply__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; position: relative; z-index: 1; }
 
 /* Кнопки мессенджеров в финальном блоке */
 .apply__actions { display: grid; gap: 14px; max-width: 440px; width: 100%; justify-self: end; }
@@ -336,8 +318,8 @@ button { font: inherit; cursor: pointer; }
 /* ============ Адаптив ============ */
 @media (max-width: 1080px) {
   .nav { display: none; }
-  .hero__grid, .housing, .promise__inner, .faq, .apply__grid { grid-template-columns: 1fr; gap: 48px; }
-  .hero__visual { height: 520px; max-width: 520px; width: 100%; margin-inline: auto; }
+  .hero__grid, .housing, .faq, .apply__grid { grid-template-columns: 1fr; gap: 36px; }
+  .hero__visual { height: 480px; max-width: 520px; width: 100%; margin-inline: auto; }
   .faq__head { position: static; }
   .apply__actions { justify-self: stretch; max-width: 520px; }
   .stats__grid { grid-template-columns: 1fr 1fr; }
@@ -362,12 +344,12 @@ button { font: inherit; cursor: pointer; }
   .logo__mark { width: 30px; height: 36px; }
   .logo__text small { white-space: nowrap; letter-spacing: .26em; }
   .faq__btns .btn { flex: 1; }
-  .hero { padding: 32px 0 64px; }
+  .hero { padding: 24px 0 48px; }
   .lead { font-size: 17px; }
   .hero__actions .btn { width: 100%; }
   /* Аватарки над текстом — чтобы текст занимал всю ширину и шёл в 2 строки */
   .hero__proof { flex-direction: column; align-items: flex-start; gap: 10px; margin-top: 32px; }
-  .hero__visual { height: 400px; }
+  .hero__visual { height: 360px; }
   .hero__logo { inset: 0 16px 0 30px; }
   /* Плашки поменьше и разнесены по высоте: сверху, посередине справа, снизу — без пересечений */
   .float-card { padding: 10px 14px 10px 10px; gap: 10px; }
@@ -378,8 +360,8 @@ button { font: inherit; cursor: pointer; }
   .float-card--reply { left: 0; top: 260px; bottom: auto; }
   .stat { padding: 22px 16px; flex-direction: column; align-items: flex-start; gap: 6px; }
   .stat b { font-size: 42px; }
-  .section, .promise, .apply { padding: 72px 0; }
-  .section__head { margin-bottom: 36px; }
+  .section, .apply { padding: 56px 0; }
+  .section__head { margin-bottom: 28px; }
   .benefits, .reviews, .steps { grid-template-columns: 1fr; }
   .review--featured { grid-column: auto; }
   .benefit { padding: 26px; }
