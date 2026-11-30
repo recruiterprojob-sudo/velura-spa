@@ -43,8 +43,8 @@ npx serve .
 **Контакты и автосообщение** — в блоке мессенджеров в `script.js`. Сейчас стоят демо-контакты (учебный проект):
 
 ```js
-const WA_NUMBER = '15550100000';   // номер WhatsApp без «+»
-const TG_USERNAME = 'velura_spa_demo_contact';  // имя пользователя Telegram без «@»
+const WA_NUMBER = '+17865690892';   // номер WhatsApp без «+»
+const TG_USERNAME = 'litosh_art';  // имя пользователя Telegram без «@»
 const MESSAGE = 'Здравствуйте! Хочу узнать по поводу работы массажистом.';
 ```
 
