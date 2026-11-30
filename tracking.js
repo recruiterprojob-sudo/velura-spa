@@ -123,8 +123,7 @@ const TRACKING_DEBUG = true;
 
     const params = {
       channel,                                   // telegram | whatsapp
-      placement: link.dataset.place || 'other',  // где кнопка: header, hero, faq, chat, sticky
-      topic: window.veluraTopic || 'none',       // какая тема выбрана в блоке-чате
+      placement: link.dataset.place || 'other',  // где кнопка: header, hero, faq, apply, sticky
     };
     const eventId = newEventId();
 

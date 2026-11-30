@@ -62,40 +62,15 @@ function calc() {
 shifts.addEventListener('input', calc);
 calc();
 
-// ===== Мессенджеры: готовый текст сообщения по выбранной теме =====
-// Контакты для кнопок Telegram и WhatsApp
+// ===== Мессенджеры: готовое сообщение для Telegram и WhatsApp =====
 const WA_NUMBER = '17865690892';
 const TG_USERNAME = 'litosh_art';
-// Ключи тем уходят в пиксели как параметр topic
-const TOPIC_KEYS = ['no_experience', 'experienced', 'relocation', 'general'];
-const TOPICS = [
-  'Здравствуйте! У меня нет опыта в массаже. Расскажите, как проходит обучение?',
-  'Здравствуйте! У меня есть опыт массажа, хочу узнать о вакансии в Velura.',
-  'Здравствуйте! Я из другого города. Расскажите, пожалуйста, про жильё.',
-  'Здравствуйте! Хочу узнать подробнее о работе мастером в Velura.',
-];
-let currentText = TOPICS[3];
-window.veluraTopic = TOPIC_KEYS[3]; // текущая тема — читает tracking.js
+// Этот текст сразу появляется в поле ввода, человеку остаётся нажать «Отправить»
+const MESSAGE = 'Здравствуйте! Хочу узнать по поводу работы массажистом.';
 
-function setTopic(i) {
-  currentText = TOPICS[i];
-  window.veluraTopic = TOPIC_KEYS[i];
-  updateLinks();
-}
-
-function updateLinks() {
-  const body = encodeURIComponent(currentText);
-  document.querySelectorAll('[data-msg="wa"]').forEach((a) => { a.href = `https://wa.me/${WA_NUMBER}?text=${body}`; });
-  document.querySelectorAll('[data-msg="tg"]').forEach((a) => { a.href = `https://t.me/${TG_USERNAME}`; });
-}
-
-// Кнопки на странице (пути, переезд, калькулятор) выбирают тему: она попадает
-// в готовый текст WhatsApp и в параметр topic у пикселей
-document.querySelectorAll('a[data-topic]').forEach((a) => {
-  a.addEventListener('click', () => setTopic(+a.dataset.topic));
-});
-
-updateLinks();
+const text = encodeURIComponent(MESSAGE);
+document.querySelectorAll('[data-msg="wa"]').forEach((a) => { a.href = `https://wa.me/${WA_NUMBER}?text=${text}`; });
+document.querySelectorAll('[data-msg="tg"]').forEach((a) => { a.href = `https://t.me/${TG_USERNAME}?text=${text}`; });
 
 // ===== Reveal on scroll =====
 const revealTargets = document.querySelectorAll(
