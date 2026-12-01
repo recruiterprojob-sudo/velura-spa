@@ -178,15 +178,15 @@ button { font: inherit; cursor: pointer; }
 .stars .ic { color: #E0A33A; width: 15px; height: 15px; }
 
 .hero__visual { position: relative; height: 540px; }
-/* Логотип компании вместо иллюстрации: арка того же размера, что была у фото */
-.hero__logo {
+/* Фото кабинета в арке (форма арки — как у знака логотипа: круглый верх, прямой низ) */
+.hero__photo {
   position: absolute; inset: 0 40px 0 60px;
-  border-radius: 999px 999px 0 0;           /* как у знака: круглый верх, прямой низ */
-  background: linear-gradient(170deg, #C46A45 0%, #B85C38 55%, #A44F2F 100%);
+  border-radius: 999px 999px 0 0;
+  background: #B88A6E;                      /* цвет-заглушка, пока фото грузится */
   box-shadow: var(--shadow-lg);
   overflow: hidden;
 }
-.hero__logo-art { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
 
 .float-card {
   position: absolute;
@@ -350,18 +350,7 @@ button { font: inherit; cursor: pointer; }
   /* Аватарки над текстом — чтобы текст занимал всю ширину и шёл в 2 строки */
   .hero__proof { flex-direction: column; align-items: flex-start; gap: 10px; margin-top: 32px; }
   .hero__visual { height: 360px; }
-  .hero__photo {
-  position: absolute; inset: 0 40px 0 60px;   /* размер и место — как было */
-  border-radius: 999px 999px 0 0;             /* форма арки — как была */
-  background: #B88A6E;                        /* цвет-заглушка, пока фото грузится */
-  box-shadow: var(--shadow-lg);
-  overflow: hidden;
-}
-.hero__photo img {
-  position: absolute; inset: 0; width: 100%; height: 100%;
-  object-fit: cover;           /* фото заполняет арку целиком без искажений */
-  object-position: 50% 50%;    /* обрезка по центру */
-}
+  .hero__photo { inset: 0 16px 0 30px; }
   /* Плашки поменьше и разнесены по высоте: сверху, посередине справа, снизу — без пересечений */
   .float-card { padding: 10px 14px 10px 10px; gap: 10px; }
   .float-card b { font-size: 15px; }
