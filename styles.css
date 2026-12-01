@@ -424,3 +424,16 @@ button { font: inherit; cursor: pointer; }
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; }
 }
+
+.hero__photo {
+  position: absolute; inset: 0 40px 0 60px;   /* размер и место — как было */
+  border-radius: 999px 999px 0 0;             /* форма арки — как была */
+  background: #B88A6E;                        /* цвет-заглушка, пока фото грузится */
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+.hero__photo img {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover;           /* фото заполняет арку целиком без искажений */
+  object-position: 50% 50%;    /* обрезка по центру */
+}
